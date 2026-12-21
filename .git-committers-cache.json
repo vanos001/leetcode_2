@@ -1,5 +1,5 @@
 {
-  "cache_date": 1797499589,
+  "cache_date": 1797871191,
   "page_authors": {
     "solution/0000-0099/0001.Two Sum/README.md": {
       "authors": [
@@ -52484,7 +52484,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
         }
       ],
-      "retrieved": 1797498975
+      "retrieved": 1797870797
     },
     "solution/CONTEST_README.md": {
       "authors": [
@@ -52495,7 +52495,7 @@
           "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
         }
       ],
-      "retrieved": 1797498979
+      "retrieved": 1797870782
     },
     "solution/4000-4099/4049.Count Values With Equally Spaced Occurrences II/README_EN.md": {
       "authors": [],
@@ -53118,20 +53118,54 @@
       "retrieved": 1797499301
     },
     "solution/4100-4199/4139.Longest Subsequence With Prime Differences I/README_EN.md": {
-      "authors": [],
-      "retrieved": 1797499301
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870797
     },
     "solution/4100-4199/4140.Count Pairs With Equal Digit Sum and Index Gap/README_EN.md": {
-      "authors": [],
-      "retrieved": 1797499301
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870797
     },
     "solution/4100-4199/4141.Longest Subsequence With Prime Differences II/README_EN.md": {
-      "authors": [],
-      "retrieved": 1797499301
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870797
     },
     "solution/4100-4199/4142.Smallest Balanced Split Queries/README_EN.md": {
-      "authors": [],
-      "retrieved": 1797499301
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        },
+        {
+          "login": "mehdijony",
+          "name": "mehdijony",
+          "url": "https://github.com/mehdijony",
+          "avatar": "https://avatars.githubusercontent.com/u/219469962?v=4"
+        }
+      ],
+      "retrieved": 1797870797
     },
     "solution/4100-4199/4143.Minimum Moves to Reach Target With a Pawn/README_EN.md": {
       "authors": [],
@@ -53366,24 +53400,234 @@
       "retrieved": 1797499475
     },
     "solution/4100-4199/4139.Longest Subsequence With Prime Differences I/README.md": {
-      "authors": [],
-      "retrieved": 1797499475
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870782
     },
     "solution/4100-4199/4140.Count Pairs With Equal Digit Sum and Index Gap/README.md": {
-      "authors": [],
-      "retrieved": 1797499475
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870782
     },
     "solution/4100-4199/4141.Longest Subsequence With Prime Differences II/README.md": {
-      "authors": [],
-      "retrieved": 1797499475
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870782
     },
     "solution/4100-4199/4142.Smallest Balanced Split Queries/README.md": {
-      "authors": [],
-      "retrieved": 1797499476
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        },
+        {
+          "login": "mehdijony",
+          "name": "mehdijony",
+          "url": "https://github.com/mehdijony",
+          "avatar": "https://avatars.githubusercontent.com/u/219469962?v=4"
+        }
+      ],
+      "retrieved": 1797870782
     },
     "solution/4100-4199/4143.Minimum Moves to Reach Target With a Pawn/README.md": {
       "authors": [],
       "retrieved": 1797499476
+    },
+    "solution/4100-4199/4145.Count Subarrays With Exactly Two Equal Endpoints/README_EN.md": {
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870797
+    },
+    "solution/4100-4199/4144.Sum of Subarray Extremum Ratios I/README_EN.md": {
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870797
+    },
+    "solution/4100-4199/4146.Maximum Score With Switching and Decay Penalties I/README_EN.md": {
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870797
+    },
+    "solution/4100-4199/4147.Sum of Subarray Extremum Ratios II/README_EN.md": {
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870797
+    },
+    "solution/4100-4199/4151.Sum of Subarray Extremum Ratios IV/README_EN.md": {
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870797
+    },
+    "solution/4100-4199/4149.Sum of Subarray Extremum Ratios III/README_EN.md": {
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870797
+    },
+    "solution/4100-4199/4148.Total Character Score/README_EN.md": {
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870797
+    },
+    "solution/4100-4199/4150.Count Good Arrays/README_EN.md": {
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870797
+    },
+    "solution/4100-4199/4144.Sum of Subarray Extremum Ratios I/README.md": {
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870782
+    },
+    "solution/4100-4199/4145.Count Subarrays With Exactly Two Equal Endpoints/README.md": {
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870782
+    },
+    "solution/4100-4199/4146.Maximum Score With Switching and Decay Penalties I/README.md": {
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870782
+    },
+    "solution/4100-4199/4147.Sum of Subarray Extremum Ratios II/README.md": {
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870782
+    },
+    "solution/4100-4199/4148.Total Character Score/README.md": {
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870782
+    },
+    "solution/4100-4199/4149.Sum of Subarray Extremum Ratios III/README.md": {
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870782
+    },
+    "solution/4100-4199/4151.Sum of Subarray Extremum Ratios IV/README.md": {
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870782
+    },
+    "solution/4100-4199/4150.Count Good Arrays/README.md": {
+      "authors": [
+        {
+          "login": "yanglbme",
+          "name": "yanglbme",
+          "url": "https://github.com/yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?v=4"
+        }
+      ],
+      "retrieved": 1797870782
     }
   }
 }
